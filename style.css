@@ -1,0 +1,101 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(rgba(10,5,30,0.75), rgba(10,5,30,0.75));
+    color: white;
+}
+
+header {
+    text-align: center;
+    padding: 60px;
+}
+
+nav {
+    background: rgba(0,0,0,0.7);
+    padding: 12px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #c084fc;
+}
+
+main {
+    padding: 40px;
+}
+
+section {
+    background: rgba(255,255,255,0.12);
+    padding: 30px;
+    margin-bottom: 40px;
+    border-radius: 15px;
+}
+
+.flex {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    flex: 1;
+    background: rgba(0,0,0,0.5);
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    background: #c084fc;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: white;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid rgba(255,255,255,0.3);
+    padding: 10px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+}
+
+.login-box {
+    max-width: 350px;
+    margin: auto;
+    background: rgba(0,0,0,0.6);
+    padding: 25px;
+    border-radius: 15px;
+}
+
+footer {
+    background: rgba(0,0,0,0.7);
+    text-align: center;
+    padding: 15px;
+}

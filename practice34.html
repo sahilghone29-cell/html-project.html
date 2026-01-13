@@ -1,0 +1,209 @@
+<html>
+
+<head>
+    <title>HTML Practice Page</title>
+
+    <style>
+        
+        body {
+            margin: 0;
+            padding: 40px;
+            font-family: Arial, sans-serif;
+            background-color: #edf4ee;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        
+        #maintitle {
+            text-align: center;
+            font-size: 48px;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+            color: #333;
+            transition: color 0.3s ease;
+        }
+
+        #maintitle:hover {
+            color: #6c63ff;
+        }
+
+        
+        #subtitile {
+            letter-spacing: 3px;
+            opacity: 0.7;
+            color: #a18cd1;
+            text-align: center;
+        }
+
+        
+        .info {
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 12px;
+            line-height: 1.7;
+            margin: 20px 0;
+        }
+
+        
+        #para {
+            background-color: #fff3cd;
+            border: 4px solid #ff9800;
+            padding: 20px;
+            transform: center;
+            margin-bottom: 30px;
+        }
+
+        
+        hr {
+            width: 900px;
+            height: 6px;
+            background-color: #6c63ff;
+            border-radius: 100px;
+            border: none;
+            margin: 30px auto;
+        }
+
+        
+        pre {
+            background-color: #111;
+            color: #00ff99;
+            padding: 20px;
+            border-radius: 10px;
+            font-family: monospace;
+            margin-bottom: 30px;
+        }
+
+        
+        .food-items {
+            list-style: none;
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 12px;
+        }
+
+        .food-items li {
+            padding: 8px 0;
+        }
+
+        
+        #steps {
+            list-style-type: upper-roman;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+
+        #steps li {
+            margin: 10px 0;
+        }
+
+        
+        a {
+            color: #555;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        a:hover {
+            text-decoration: underline;
+            color: #6c63ff;
+        }
+
+        
+        .card {
+            border: 1px solid #ddd;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+            border-radius: 15px;
+            padding: 20px;
+            margin: 30px 0;
+        }
+
+        
+        .highlight {
+            color: #ff4081;
+            font-size: 1.2em;
+            font-weight: bold;
+        }
+
+        
+        button {
+            padding: 12px 30px;
+            border-radius: 30px;
+            border: none;
+            background-color: #6c63ff;
+            color: white;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #5548c8;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+            transform: scale(1.08);
+        }
+
+        
+        footer {
+            font-size: 12px;
+            color: #888;
+            text-align: center;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1 id="maintitle">Main Heading</h1>
+
+    <h3 id="subtitile">Sub Heading</h3>
+
+    <p class="info">
+        <b>HTML</b> stands for HyperText Markup Language.<br>
+        It’s the <strong>standard language</strong> used to <i>create</i> and
+        <i>structure</i> web pages.
+    </p>
+
+    <p id="para">
+        <mark>Chemical Formula</mark><br>
+        Water – H<sub>2</sub>O<br><br>
+        <mark>Maths Formula</mark><br>
+        4<sup>2</sup> = 16
+    </p>
+
+    <hr>
+
+    <pre>
+Hello Hacker 
+This text
+looks
+cool.
+    </pre>
+
+    <ul class="food-items">
+        <li>Burger</li>
+        <li>Pizza</li>
+        <li>French Fries</li>
+    </ul>
+
+    <ol id="steps">
+        <li>Turn on the Computer</li>
+        <li>Open VS Code</li>
+        <li>Start Coding</li>
+    </ol>
+
+    <a href="https://linkedin.com/in/sahil-ghone-011642340" target="_blank">
+        Link To My LinkedIn Account
+    </a>
+
+    <div class="card">
+        This is a <span class="highlight">modern</span> card UI
+    </div>
+
+    <button>Submit</button>
+
+    <footer>
+         2026 Sahil Ghone
+    </footer>
+
+</body>
+</html>

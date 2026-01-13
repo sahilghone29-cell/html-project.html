@@ -1,0 +1,167 @@
+<html>
+<head>
+    <style>
+        body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(rgba(10,5,30,0.75), rgba(10,5,30,0.75)),
+                url("a.avif");
+    background-size: cover;
+    background-attachment: fixed;
+    color: white;
+}
+
+header {
+    text-align: center;
+    padding: 60px;
+}
+
+nav {
+    background: rgba(0,0,0,0.7);
+    padding: 12px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #c084fc;
+}
+
+main {
+    padding: 40px;
+}
+
+section {
+    background: rgba(255,255,255,0.12);
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 15px;
+}
+
+img {
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+.flex {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    flex: 1;
+    background: rgba(0,0,0,0.4);
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    background: #c084fc;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: white;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid rgba(255,255,255,0.3);
+    padding: 10px;
+}
+
+footer {
+    background: rgba(0,0,0,0.7);
+    text-align: center;
+    padding: 15px;
+}
+
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+}
+
+.login-box {
+    background: rgba(0,0,0,0.6);
+    padding: 30px;
+    border-radius: 15px;
+    width: 300px;
+}
+    </style>
+    
+    <title>Home</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Welcome to <span>My Portfolio</span></h1>
+    <p><strong>Modern</strong> and Creative Web Solutions</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="services.html">Services</a>
+    <a href="contact.html">Contact Us</a>
+    <a href="login.html">Login</a>
+</nav>
+
+<main>
+
+<section>
+    <img src="a.avif" alt="Website Banner">
+</section>
+
+<section>
+    <article>
+        <h2>Welcome</h2>
+        <p>I am <strong>Sahill Ganesh Ghone</strong>, passionate about <Web Development></Web>.</p>
+    </article>
+
+    <ul>
+        <li>Responsive Design</li>
+        <li>Clean UI</li>
+        <li>User Friendly</li>
+    </ul>
+</section>
+
+<section class="flex">
+    <div class="card">HTML</div>
+    <div class="card">CSS</div>
+    <div class="card">UI Design</div>
+</section>
+
+</main>
+
+<footer>
+    <p>© 2026 Sahill Ganesh Ghone</p>
+</footer>
+
+</body>
+</html>
